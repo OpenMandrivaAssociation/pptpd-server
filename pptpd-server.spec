@@ -23,6 +23,11 @@ URL:		https://poptop.sourceforge.net/
 Provides:	%{realname} = %{version}-%{release} poptop = %{version}-%{release}
 Requires:	tcp_wrappers ppp = %{pppver}
 # We need ppp to get its version
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:	ppp
 Requires(post):	rpm-helper
 Requires(preun):	rpm-helper
